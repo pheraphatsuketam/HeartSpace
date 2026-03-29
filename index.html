@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Motivation Wall</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+
+<script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+
+</head>
+
+<body>
+
+<div id="background"></div>
+<div id="sparkles"></div>
+<div id="bubbles"></div>
+
+<!-- popup guide -->
+
+<div id="introPopup">
+
+<div class="introBox">
+
+<h2 id="introTitle">แปะหัวใจของคุณ❤️</h2>
+
+<p id="introText">
+นี้คือกำแพงกำลังแปะใจ ส่งต่อข้อความดี ๆ แปะใจให้เพื่อน ๆ รับพลังบวกไปด้วยกัน 🌟💌
+</p>
+
+<button onclick="closeIntro()" id="startBtn">เ❤️ แปะใจเลย!</button>
+
+</div>
+
+</div>
+
+<div class="header">
+
+<h1 id="title">กำแพงแปะใจ💌</h1>
+
+<button class="write-btn" onclick="openModal()" id="writeBtn">
++ เขียนกำลังใจ
+</button>
+
+
+<button onclick="openIntro()" id="guideBtn">❔ Guide</button>
+
+<button onclick="setLang('th')">TH</button>
+<button onclick="setLang('en')">EN</button>
+
+
+
+</div>
+
+<div id="wall"></div>
+
+<!-- modal -->
+
+<div id="modal">
+
+<div class="modal-box">
+
+<h3 id="chooseText">เลือกโพสต์อิท</h3>
+
+<div class="note-select">
+
+<label>
+<input type="radio" name="style" value="yellow" checked>
+<div class="note-preview yellow"></div>
+</label>
+
+<label>
+<input type="radio" name="style" value="pink">
+<div class="note-preview pink"></div>
+</label>
+
+<label>
+<input type="radio" name="style" value="blue">
+<div class="note-preview blue"></div>
+</label>
+
+<label>
+<input type="radio" name="style" value="green">
+<div class="note-preview green"></div>
+</label>
+
+</div>
+
+<input id="messageInput" placeholder="เขียนกำลังใจ..." maxlength="60">
+
+<br><br>
+
+<button class="post-btn" onclick="submitNote()" id="postBtn">โพสต์</button>
+
+<button class="close-btn" onclick="closeModal()" id="closeBtn">ปิด</button>
+
+</div>
+
+</div>
+
+<div id="zoomOverlay">
+
+<div id="zoomNote"></div>
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html> 
